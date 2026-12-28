@@ -1,0 +1,49 @@
+/* CADENCE — Industrial Hardware Theme Tokens */
+
+:root {
+  /* Carbon Surfaces */
+  --cad-bg: #0c0e11;
+  --cad-surface: #14171c;
+  --cad-surface-raised: #1b1f26;
+  --cad-surface-glass: rgba(12, 14, 17, 0.86);
+
+  /* Ink */
+  --cad-fg: #f3f5f8;
+  --cad-fg-dim: #9aa3b2;
+  --cad-fg-subtle: #667080;
+
+  /* Precision Lines */
+  --cad-line: #252b34;
+  --cad-line-strong: #37404e;
+
+  /* Signature Signal Accent */
+  --cad-signal: #ff4d1c;
+  --cad-signal-bright: #ff693f;
+  --cad-signal-glow: rgba(255, 77, 28, 0.16);
+  --cad-ok: #30c48d;
+  --cad-amber: #f5b642;
+
+  /* Typography */
+  --cad-display: "Space Grotesk", system-ui, -apple-system, sans-serif;
+  --cad-mono: "IBM Plex Mono", ui-monospace, SFMono-Regular, monospace;
+  --cad-sans: "Inter", system-ui, -apple-system, sans-serif;
+
+  /* Radii — Sharp milled hardware aesthetic */
+  --cad-r-xs: 2px;
+  --cad-r-sm: 4px;
+  --cad-r-md: 8px;
+
+  /* Layout */
+  --cad-max: 1400px;
+  --cad-nav-h: 64px;
+
+  /* Motion */
+  --cad-snap: cubic-bezier(0.2, 0.9, 0.2, 1);
+  --cad-t-fast: 140ms;
+  --cad-t-mid: 260ms;
+  --cad-t-slow: 460ms;
+
+  /* Elevation */
+  --cad-shadow-modal: 0 32px 90px rgba(0, 0, 0, 0.65);
+  --cad-shadow-panel: -24px 0 60px rgba(0, 0, 0, 0.55);
+}

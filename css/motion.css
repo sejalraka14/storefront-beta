@@ -1,0 +1,82 @@
+/* CADENCE — Keyframes & Motion System */
+
+@keyframes cad-marquee {
+  from {
+    transform: translateX(0);
+  }
+  to {
+    transform: translateX(-50%);
+  }
+}
+
+@keyframes cad-pulse-dot {
+  0%, 100% {
+    opacity: 1;
+    transform: scale(1);
+  }
+  50% {
+    opacity: 0.5;
+    transform: scale(0.82);
+  }
+}
+
+@keyframes cad-tile-in {
+  from {
+    opacity: 0;
+    transform: translateY(10px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+@keyframes cad-modal-pop {
+  from {
+    opacity: 0;
+    transform: translate(-50%, -47%) scale(0.97);
+  }
+  to {
+    opacity: 1;
+    transform: translate(-50%, -50%) scale(1);
+  }
+}
+
+.cad-status-dot {
+  display: inline-block;
+  width: 7px;
+  height: 7px;
+  border-radius: 50%;
+  background-color: var(--cad-ok);
+  animation: cad-pulse-dot 2.2s ease-in-out infinite;
+}
+
+.cad-reveal-block {
+  opacity: 0;
+  transform: translateY(18px);
+  transition: opacity var(--cad-t-slow) var(--cad-snap), transform var(--cad-t-slow) var(--cad-snap);
+}
+
+.cad-reveal-block.in-view {
+  opacity: 1;
+  transform: translateY(0);
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .cad-ticker-track,
+  .cad-status-dot {
+    animation: none;
+  }
+
+  .cad-reveal-block {
+    opacity: 1;
+    transform: none;
+  }
+
+  *,
+  *::before,
+  *::after {
+    transition-duration: 0.01ms !important;
+    animation-duration: 0.01ms !important;
+  }
+}

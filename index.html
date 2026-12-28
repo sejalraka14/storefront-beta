@@ -1,0 +1,356 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta
+      name="description"
+      content="CADENCE — Precision machined audio hardware, planar reference headphones, field synthesizers, and balanced desktop amplifiers."
+    />
+    <title>CADENCE® — Precision Audio Hardware &amp; Desk Instruments</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500;600&family=Inter:wght@400;500;600&family=Space+Grotesk:wght@500;600;700&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="css/reset.css" />
+    <link rel="stylesheet" href="css/theme.css" />
+    <link rel="stylesheet" href="css/grid.css" />
+    <link rel="stylesheet" href="css/modules.css" />
+    <link rel="stylesheet" href="css/motion.css" />
+  </head>
+  <body>
+    <div class="cad-ticker" aria-hidden="true">
+      <div class="cad-ticker-track">
+        <span>BATCH 09 SHIPPING NOW</span>
+        <span>&bull;</span>
+        <span>USE CODE AUDIO10 FOR 10% OFF</span>
+        <span>&bull;</span>
+        <span>CNC 6061 ALUMINUM CHASSIS</span>
+        <span>&bull;</span>
+        <span>WORLDWIDE INSURED FREIGHT</span>
+        <span>&bull;</span>
+        <span>3-YEAR HARDWARE WARRANTY</span>
+        <span>&bull;</span>
+        <span>BATCH 09 SHIPPING NOW</span>
+        <span>&bull;</span>
+        <span>USE CODE AUDIO10 FOR 10% OFF</span>
+        <span>&bull;</span>
+        <span>CNC 6061 ALUMINUM CHASSIS</span>
+        <span>&bull;</span>
+        <span>WORLDWIDE INSURED FREIGHT</span>
+        <span>&bull;</span>
+        <span>3-YEAR HARDWARE WARRANTY</span>
+      </div>
+    </div>
+
+    <header class="cad-topbar">
+      <div class="cad-wrap cad-topbar-inner">
+        <a class="cad-logo" href="#top" aria-label="CADENCE Home">
+          <span class="cad-logo-dot" aria-hidden="true"></span>
+          <span>CADENCE</span>
+        </a>
+
+        <nav class="cad-nav-menu" aria-label="Primary navigation">
+          <a href="#hardware">Hardware</a>
+          <a href="#engineering">Engineering</a>
+          <a href="#dispatch">Release Log</a>
+          <a href="#footer">Support</a>
+        </nav>
+
+        <div class="cad-topbar-right">
+          <button
+            type="button"
+            class="cad-btn-cart"
+            data-open-cart
+            aria-label="Open hardware crate"
+          >
+            <span>Crate</span>
+            <span class="cad-cart-pill" id="cartPill">0</span>
+          </button>
+          <button
+            type="button"
+            class="cad-menu-btn"
+            data-toggle-nav
+            aria-label="Toggle mobile menu"
+          >
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+              <line x1="4" y1="7" x2="20" y2="7" />
+              <line x1="4" y1="12" x2="20" y2="12" />
+              <line x1="4" y1="17" x2="20" y2="17" />
+            </svg>
+          </button>
+        </div>
+      </div>
+    </header>
+
+    <div class="cad-mobile-sheet" id="mobileSheet" aria-label="Mobile menu">
+      <a href="#hardware" data-close-overlays>Hardware Catalog</a>
+      <a href="#engineering" data-close-overlays>Engineering Standards</a>
+      <a href="#dispatch" data-close-overlays>Batch Release Alerts</a>
+      <a href="#footer" data-close-overlays>Support &amp; Specs</a>
+    </div>
+
+    <main id="top">
+      <section class="cad-hero" aria-labelledby="heroTitle">
+        <div class="cad-wrap">
+          <div class="cad-bento-hero">
+            <div class="cad-hero-primary">
+              <div>
+                <p class="cad-hero-kicker">
+                  <span class="cad-status-dot" aria-hidden="true"></span>
+                  SERIES 04 // BERLIN &amp; TOKYO LABS
+                </p>
+                <h1 class="cad-hero-title" id="heroTitle">
+                  Tactile sound hardware built for <span>zero drift</span>.
+                </h1>
+                <p class="cad-hero-copy">
+                  Reference planar headphones, portable FM field synthesizers, and Class-A
+                  rotary amplification engineered for composers, mastering desks, and daily
+                  listeners who demand physical precision.
+                </p>
+                <div class="cad-hero-cta-row">
+                  <a class="cad-btn cad-btn-signal" href="#hardware">Browse Catalog</a>
+                  <button type="button" class="cad-btn cad-btn-ghost" data-inspect="CAD-IN09">
+                    Inspect K-9 Synth
+                  </button>
+                </div>
+              </div>
+              <p class="cad-mono-tag">
+                SYS.VER 2.6 &middot; ALL UNITS CALIBRATED INDIVIDUALLY BEFORE DISPATCH
+              </p>
+            </div>
+
+            <div class="cad-hero-visual">
+              <img
+                src="assets/hero-hardware.jpg"
+                alt="Dark minimalist synthesizer and reference headphone desk setup"
+                width="1200"
+                height="800"
+              />
+            </div>
+
+            <div class="cad-hero-telemetry" aria-label="Hardware benchmarks">
+              <div class="cad-telemetry-cell">
+                <span class="cad-telemetry-val">126 dB</span>
+                <span class="cad-telemetry-key">SNR Balanced</span>
+              </div>
+              <div class="cad-telemetry-cell">
+                <span class="cad-telemetry-val">6061-T6</span>
+                <span class="cad-telemetry-key">Milled Chassis</span>
+              </div>
+              <div class="cad-telemetry-cell">
+                <span class="cad-telemetry-val">36 MO</span>
+                <span class="cad-telemetry-key">Lab Warranty</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="cad-catalog" id="hardware" aria-labelledby="catalogTitle">
+        <div class="cad-wrap">
+          <div class="cad-section-bar cad-reveal-block">
+            <div>
+              <p class="cad-mono-tag">INDEX // 01&mdash;08</p>
+              <h2 class="cad-section-title" id="catalogTitle">Production Hardware</h2>
+            </div>
+            <p class="cad-mono-tag" id="unitCount" aria-live="polite">8 UNITS</p>
+          </div>
+
+          <div class="cad-toolbar">
+            <div class="cad-filter-pills" id="filterPills" role="group" aria-label="Filter hardware category">
+              <!-- Populated by js/ui.js -->
+            </div>
+
+            <div class="cad-tools-right">
+              <label class="visually-hidden" for="catalogSearch">Search hardware</label>
+              <input
+                type="search"
+                id="catalogSearch"
+                class="cad-input cad-search-field"
+                placeholder="Search SKU or name..."
+              />
+              <label class="visually-hidden" for="catalogSort">Sort hardware</label>
+              <select id="catalogSort" class="cad-select">
+                <option value="featured">Sort: Featured</option>
+                <option value="price-asc">Price: Low &rarr; High</option>
+                <option value="price-desc">Price: High &rarr; Low</option>
+                <option value="name">Name: A &rarr; Z</option>
+              </select>
+            </div>
+          </div>
+
+          <div class="cad-hardware-grid" id="hardwareGrid">
+            <!-- Populated by js/ui.js -->
+          </div>
+        </div>
+      </section>
+
+      <section class="cad-principles" id="engineering" aria-labelledby="engTitle">
+        <div class="cad-wrap">
+          <p class="cad-mono-tag">DESIGN PROTOCOL</p>
+          <h2 class="cad-section-title" id="engTitle" style="margin-top: 0.45rem;">
+            Engineered to outlive software cycles.
+          </h2>
+
+          <div class="cad-principles-grid cad-reveal-block">
+            <article class="cad-principle-card">
+              <span class="cad-principle-idx">[01]</span>
+              <h3>Modular Serviceability</h3>
+              <p>
+                Torx fasteners, replaceable batteries, and socketed rotary encoders allow field
+                servicing in under ten minutes with standard desk tools.
+              </p>
+            </article>
+            <article class="cad-principle-card">
+              <span class="cad-principle-idx">[02]</span>
+              <h3>Measured Acoustics</h3>
+              <p>
+                Every M-1 headphone driver pair and Mono-5 cabinet ships with an individual
+                frequency sweep curve signed on our test bench.
+              </p>
+            </article>
+            <article class="cad-principle-card">
+              <span class="cad-principle-idx">[03]</span>
+              <h3>Open Firmware</h3>
+              <p>
+                USB-MIDI tools and the Helix-06 controller run QMK/VIA and class-compliant
+                drivers without mandatory cloud accounts or background bloat.
+              </p>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <section class="cad-dispatch" id="dispatch" aria-labelledby="dispatchTitle">
+        <div class="cad-wrap">
+          <div class="cad-dispatch-box cad-reveal-block">
+            <div>
+              <p class="cad-mono-tag">BATCH TELEMETRY</p>
+              <h2 class="cad-section-title" id="dispatchTitle" style="margin-top: 0.4rem;">
+                Get firmware drops &amp; restock alerts.
+              </h2>
+              <p style="margin-top: 0.65rem; font-size: 0.92rem; color: var(--cad-fg-dim); max-width: 46ch;">
+                Zero marketing clutter. One concise dispatch whenever new production batches,
+                CAD schematics, or synthesizer soundbanks release.
+              </p>
+            </div>
+            <div>
+              <form class="cad-dispatch-form" id="dispatchForm" novalidate>
+                <label class="visually-hidden" for="dispatchEmail">Email address</label>
+                <input
+                  type="email"
+                  id="dispatchEmail"
+                  class="cad-input"
+                  placeholder="engineer@domain.com"
+                  required
+                />
+                <button type="submit" class="cad-btn cad-btn-signal">Subscribe</button>
+              </form>
+              <p class="cad-form-msg" id="dispatchMsg" aria-live="polite"></p>
+            </div>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer class="cad-footer" id="footer">
+      <div class="cad-wrap">
+        <div class="cad-footer-grid">
+          <div>
+            <a class="cad-logo" href="#top">
+              <span class="cad-logo-dot" aria-hidden="true"></span>
+              <span>CADENCE</span>
+            </a>
+            <p style="margin-top: 0.9rem; font-size: 0.86rem; color: var(--cad-fg-dim); max-width: 34ch;">
+              Precision audio electronics and tactile studio instruments designed in Kreuzberg,
+              Berlin and assembled in small numbered batches.
+            </p>
+          </div>
+
+          <div>
+            <h3 class="cad-footer-label">Categories</h3>
+            <ul class="cad-footer-list">
+              <li><button type="button" data-jump-group="all">All Units</button></li>
+              <li><button type="button" data-jump-group="headphones">Headphones</button></li>
+              <li><button type="button" data-jump-group="instruments">Instruments</button></li>
+              <li><button type="button" data-jump-group="amplification">DAC &amp; Amps</button></li>
+              <li><button type="button" data-jump-group="studio">Studio Gear</button></li>
+            </ul>
+          </div>
+
+          <div>
+            <h3 class="cad-footer-label">Resources</h3>
+            <ul class="cad-footer-list">
+              <li><a href="#engineering">Design Protocol</a></li>
+              <li><a href="#dispatch">Firmware Updates</a></li>
+              <li><a href="#hardware">Warranty Terms</a></li>
+              <li><a href="#hardware">Shipping Rates</a></li>
+            </ul>
+          </div>
+
+          <div>
+            <h3 class="cad-footer-label">Lab Contact</h3>
+            <ul class="cad-footer-list">
+              <li><a href="mailto:lab@cadence-audio.example">lab@cadence-audio.example</a></li>
+              <li><span>Oranienstraße 185, Berlin</span></li>
+              <li><span>52.5015° N, 13.4211° E</span></li>
+            </ul>
+          </div>
+        </div>
+
+        <div class="cad-footer-bar">
+          <span>&copy; 2026 CADENCE Audio Lab. All rights reserved.</span>
+          <span>Pure HTML5 / CSS3 / Vanilla ES Modules &middot; Vercel Ready</span>
+        </div>
+      </div>
+    </footer>
+
+    <!-- Shared Scrim -->
+    <div class="cad-scrim" id="cadScrim" aria-hidden="true"></div>
+
+    <!-- Centered Hardware Spec Modal -->
+    <div
+      class="cad-modal"
+      id="specModal"
+      role="dialog"
+      aria-modal="true"
+      aria-hidden="true"
+      aria-labelledby="modalSkuLabel"
+    >
+      <div class="cad-modal-head">
+        <span class="cad-mono-tag" id="modalSkuLabel">SPEC SHEET</span>
+        <button type="button" class="cad-icon-x" data-close-overlays aria-label="Close specification modal">
+          &times;
+        </button>
+      </div>
+      <div class="cad-modal-grid" id="specModalBody"></div>
+    </div>
+
+    <!-- Side Cart Panel -->
+    <aside
+      class="cad-cart-panel"
+      id="cartPanel"
+      role="dialog"
+      aria-modal="true"
+      aria-hidden="true"
+      aria-label="Hardware crate"
+    >
+      <div class="cad-cart-head">
+        <span class="cad-mono-tag" style="color: var(--cad-fg);">HARDWARE CRATE</span>
+        <button type="button" class="cad-icon-x" data-close-overlays aria-label="Close crate panel">
+          &times;
+        </button>
+      </div>
+      <div class="cad-cart-body" id="cartBody"></div>
+      <div class="cad-cart-foot" id="cartFoot"></div>
+    </aside>
+
+    <!-- Notification Toast -->
+    <div class="cad-toast" id="cadToast" role="status" aria-live="polite"></div>
+
+    <script type="module" src="js/interactions.js"></script>
+  </body>
+</html>
